@@ -9,7 +9,9 @@
 
 Documentation sites get the most out of this: readers who cannot find an answer in the docs usually leave. The widget catches that moment, answers from your knowledge base, and files a ticket when it cannot.
 
-![The DeskCrew AI support widget open on a Docusaurus documentation site, answering a reader question from the knowledge base](https://deskcrew.b-cdn.net/plugins/docusaurus-hero.png)
+[![The DeskCrew AI support widget opening on a Docusaurus documentation site and answering a reader question from the knowledge base](https://deskcrew.b-cdn.net/plugins/docusaurus-demo.gif)](https://deskcrew.b-cdn.net/plugins/docusaurus-demo.mp4)
+
+<sub>The widget running on a Docusaurus site. <a href="https://deskcrew.b-cdn.net/plugins/docusaurus-demo.mp4">Watch the full quality video</a>.</sub>
 
 ## Install
 
