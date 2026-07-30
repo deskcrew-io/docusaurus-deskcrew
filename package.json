@@ -1,16 +1,23 @@
 {
   "name": "@deskcrew/docusaurus-plugin",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Docusaurus plugin that adds the DeskCrew support widget (live chat, instant answers and a help center) to every page.",
   "keywords": [
     "docusaurus",
     "docusaurus-plugin",
-    "deskcrew",
     "support",
-    "chat",
-    "widget",
     "helpdesk",
-    "live-chat"
+    "help desk",
+    "customer support",
+    "live chat",
+    "chat widget",
+    "support widget",
+    "ai chat",
+    "ai support",
+    "ticketing",
+    "support tickets",
+    "knowledge base",
+    "deskcrew"
   ],
   "repository": {
     "type": "git",
