@@ -15,8 +15,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1/docusaurus-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/webmilmind1/docusaurus-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
-  <a href="https://github.com/webmilmind1/docusaurus-deskcrew"><img src="https://img.shields.io/github/license/webmilmind1/docusaurus-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
+  <a href="https://github.com/deskcrew-io/docusaurus-deskcrew/stargazers"><img src="https://img.shields.io/github/stars/deskcrew-io/docusaurus-deskcrew?style=flat&logo=github&label=Stars&color=ffd33d" alt="GitHub stars"></a>
+  <a href="https://github.com/deskcrew-io/docusaurus-deskcrew"><img src="https://img.shields.io/github/license/deskcrew-io/docusaurus-deskcrew?style=flat&label=License&color=e3a82b" alt="License"></a>
 </p>
 
 <p align="center">
@@ -29,7 +29,9 @@
   <a href="https://www.youtube.com/channel/UCW7g7TLiUbnK8zWF513ckFA"><img src="https://img.shields.io/badge/Watch_on_YouTube-FF0000?style=for-the-badge&logoColor=white&logo=youtube" alt="Watch on YouTube"></a>
 </p>
 
-<p align="center"><i>⭐ Help more people find DeskCrew. Star this repo!</i></p>
+<p align="center">
+  <a href="https://github.com/deskcrew-io/docusaurus-deskcrew"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star this repository. One click helps other small teams find us." width="640"></a>
+</p>
 <!-- deskcrew-header:end -->
 
 [![npm](https://img.shields.io/npm/v/@deskcrew/docusaurus-plugin?color=4f46e5&label=npm)](https://www.npmjs.com/package/@deskcrew/docusaurus-plugin)
